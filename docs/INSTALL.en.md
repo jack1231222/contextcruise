@@ -8,7 +8,7 @@ Before upgrading, keep a copy of your current app and back up `~/Library/Applica
 
 1. Open the ContextCruise app menu and enable **Receive Beta Updates**.
 2. Choose **Check for Updates**. For periodic checks, also enable **Automatically Check for Updates**.
-3. When Sparkle offers the desired version, choose **Install Update** and follow the prompts. After relaunch, check the version in About ContextCruise.
+3. When Sparkle offers the desired version, choose **Install Update** and follow the prompts. After relaunch, open the full window and check for 12.0.12 in the title bar.
 
 If the update is unavailable, use the DMG below. Turn off **Receive Beta Updates** to leave the beta channel. This does not downgrade the installed app.
 
