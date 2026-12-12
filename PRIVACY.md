@@ -1,7 +1,26 @@
 # Privacy notice
 
-ContextCruise reads local records from the Codex data folder you select. Settings, indexes, and derived history are saved in the application's data directory. Additional local sources can be selected in Settings. Machine traffic monitoring is optional and measures byte counts and rates.
+## Local data and permissions
 
-The statistics edition does not start the paid semantic analysis worker. Costs are local estimates. Optional online functions include update and pricing checks and reporting to a compatible HTTPS service you select. Reporting is off by default. Preview the report fields before enabling transmission. Connection credentials are handled via Keychain. Sparkle contacts the update feed when you check for updates or enable automatic checks.
+ContextCruise reads session records in the Codex folder you select. Settings, indexes, and derived history are stored locally in the app's data directory. Titles and excerpts may contain sensitive information.
+
+ChatGPT, Kimi Desktop, and DeepSeek Harness are independent options in **Settings > Data Sources**. All three are off on new installations. Upgrades retain saved choices.
+
+- **ChatGPT** looks up conversation titles in the selected local catalog. With macOS Accessibility access, it also reads visible text locally to estimate token rates.
+- **Kimi Desktop** reads local activity records and titles. Kimi Chat also uses Accessibility to estimate output speed from visible text.
+- **DeepSeek Harness** reads local session records, including titles and usage.
+
+Accessibility is optional for log monitoring. You can revoke it in **System Settings > Privacy & Security > Accessibility**. Visible-text estimates are computed locally.
+
+Message search scans loaded Codex and DeepSeek Harness records on demand. You can include archived records. Leaving search releases the matching snippets. The app does not build a persistent full-text index for this search.
+
+## Network activity
+
+- **Traffic monitoring** samples machine-wide byte counts and rates locally. Public IP detection is separate. Manual or automatic checks contact `ip111.cn`, `us.ip111.cn`, and `sspanel.net`. These services see the public IP used for each request and may return a country or region.
+- **Prices and exchange rates** can be refreshed online. When enabled, the app checks at startup and hourly, retaining cached values if a refresh fails. Public price requests do not include conversation content or API keys.
+- **Statistical reporting** is off by default. Saving a service address stores it locally. Checking compatibility contacts that HTTPS service. Review its terms and preview the report fields before registering and enabling reports. Reports can include a device ID, display name, activity, timestamps, token rates, and usage by source and model. Depending on the service, reports may also include cost estimates and traffic counts. Conversation titles and message text are excluded from statistical reports. Service credentials are stored in Keychain.
+- **Sparkle** contacts the selected update feed for manual or automatic update checks. Beta updates are opt-in.
+
+Traffic sampling, automatic IP checks, and online price and exchange-rate updates are off on new installations. Local monitoring does not request paid model analysis.
 
 Do not post session logs, databases, credentials, or identifying screenshots to public issues. See [Security](SECURITY.md).

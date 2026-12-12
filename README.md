@@ -1,19 +1,21 @@
 # ContextCruise
 
-A macOS conversation monitor for Codex. The current statistics edition shows compaction counts, output speed, model and tool time, and token usage across conversations.
+Monitor Codex conversations from the macOS menu bar or a full window. See which sessions are running, how much context remains, how often compaction occurs, and where time goes between model output and tools.
 
-**[Download ContextCruise 11.21.45 for Apple Silicon](https://github.com/jack1231222/contextcruise/releases/download/v11.21.45-beta.1/ContextCruise-11.21.45-beta.1-macOS-arm64.dmg)** · [Release notes](https://github.com/jack1231222/contextcruise/releases/tag/v11.21.45-beta.1)
+**[Download ContextCruise 12.0.12-beta.1 for Apple Silicon](https://github.com/jack1231222/contextcruise/releases/download/v12.0.12-beta.1/ContextCruise-12.0.12-beta.1-macOS-arm64.dmg)** · [Release notes](https://github.com/jack1231222/contextcruise/releases/tag/v12.0.12-beta.1) · [SHA256SUMS](https://github.com/jack1231222/contextcruise/releases/download/v12.0.12-beta.1/SHA256SUMS)
 
-> **Upgrading from 1.0.0-beta.2?** In the ContextCruise app menu, turn on both **Receive Beta Updates（接收测试版更新）** and **Automatically Check for Updates（自动检查更新）**. When prompted, click **Install Update**. ContextCruise will install 11.21.45 and reopen automatically.
+Requires macOS 14 or later. The interface is in Simplified Chinese. The [11.21.45 statistics beta](https://github.com/jack1231222/contextcruise/releases/tag/v11.21.45-beta.1) and [bilingual 1.0.0-beta.2 for macOS 13 or later](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remain available.
 
-This public beta requires macOS 14 or later and has a Simplified Chinese interface. The [previous bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available for macOS 13 and for users who prefer English.
+> **Already using ContextCruise?** In the app menu, enable **Receive Beta Updates**, then choose **Check for Updates**. Enable **Automatically Check for Updates** for future checks. See the [upgrade guide](docs/INSTALL.md) for backup and installation steps.
 
-Click the menu bar icon for the compact two-column conversation view. The single-line summary shows active generation and tools, output and total token rates, today's token count, a five-minute output trend, and machine download/upload rates when traffic monitoring is enabled. Expand the summary for full charts or open a card for performance, usage, compactions, and subagents.
+![ContextCruise showing synthetic conversations](assets/contextcruise-12.0.12.png)
 
-![Compact menu bar overview with two synthetic conversations](assets/contextcruise-11.21.45-menu.png)
+Choose your local Codex folder on first launch. In Settings, you can enable ChatGPT, Kimi Desktop, and DeepSeek Harness independently. All three are disabled by default on new installations. ChatGPT and Kimi Chat speed estimates use visible text and require macOS Accessibility access.
 
-Choose your local Codex data folder on first launch. Extra data sources and remote statistical reporting are optional. Cost figures are estimates, not bills.
+- Filter cards by activity, compactions, or context usage. Press **Command-F** to find a card or **Shift-Command-F** to search local Codex and DeepSeek Harness messages.
+- Compare model performance, inspect active subagents, and review usage by week, month, or year. API-equivalent costs are estimates.
+- Adjust zoom independently in the menu bar and the full window.
 
-[Installation](docs/INSTALL.md) · [Known limitations](docs/KNOWN_ISSUES.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Installation](docs/INSTALL.md) · [FAQ](docs/FAQ.md) · [Known limitations](docs/KNOWN_ISSUES.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Official releases are free to use under the [free-use license](FREE_USE_LICENSE.md). Proprietary source is maintained separately. This independent project is not affiliated with OpenAI.
+Official releases are free to use under the [free-use license](FREE_USE_LICENSE.md). Proprietary source is maintained separately. This independent project is not affiliated with OpenAI, Moonshot AI, or DeepSeek.

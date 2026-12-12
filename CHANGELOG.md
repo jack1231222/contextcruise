@@ -1,5 +1,14 @@
 # Release Notes
 
+## 12.0.12-beta.1 · Build 10024
+
+- Filter conversations by activity, compaction count, context usage, or recent completion. Reorder cards and undo a hide.
+- Search loaded Codex and DeepSeek Harness messages with **Shift-Command-F**. Use **Command-F** for card search.
+- Enable ChatGPT, Kimi Desktop, and DeepSeek Harness separately. All three are off by default on new installations. Upgrades retain saved settings.
+- Compare model performance and active subagents, browse weekly, monthly, and yearly usage, and review unpriced requests.
+- Set independent zoom levels for the menu bar and full window. Public IP checks can show the reported country or region.
+- Requires Apple Silicon and macOS 14 or later. The interface is in Simplified Chinese.
+
 ## 11.21.45 statistics beta (build 10022)
 
 - Compact menu bar and full window share conversation cards, counts, search, and detail views.
