@@ -4,15 +4,17 @@
 
 ContextCruise reads session records in the Codex folder you select. Settings, indexes, and derived history are stored locally in the app's data directory. Titles and excerpts may contain sensitive information.
 
-ChatGPT, Kimi Desktop, and DeepSeek Harness are independent options in **Settings > Data Sources**. All three are off on new installations. Upgrades retain saved choices.
+ChatGPT, Kimi Desktop, and DeepSeek Harness are independent options under **Settings → Data sources** in the full window. All three are off on new installations. Upgrades retain saved choices.
 
 - **ChatGPT** looks up conversation titles in the selected local catalog. With macOS Accessibility access, it also reads visible text locally to estimate token rates.
 - **Kimi Desktop** reads local activity records and titles. Kimi Chat also uses Accessibility to estimate output speed from visible text.
 - **DeepSeek Harness** reads local session records, including titles and usage.
 
-Accessibility is optional for log monitoring. You can revoke it in **System Settings > Privacy & Security > Accessibility**. Visible-text estimates are computed locally.
+Accessibility is optional for log monitoring. You can revoke it in **System Settings → Privacy & Security → Accessibility**. Visible-text estimates are computed locally.
 
 Message search scans loaded Codex and DeepSeek Harness records on demand. You can include archived records. Leaving search releases the matching snippets. The app does not build a persistent full-text index for this search.
+
+**Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list. The app saves your language preference locally. Changing it affects the interface after you reopen the app and leaves your conversations in their original language.
 
 ## Network activity
 
@@ -23,4 +25,6 @@ Message search scans loaded Codex and DeepSeek Harness records on demand. You ca
 
 Traffic sampling, automatic IP checks, and online price and exchange-rate updates are off on new installations. Local monitoring does not request paid model analysis.
 
-Do not post session logs, databases, credentials, or identifying screenshots to public issues. See [Security](SECURITY.md).
+## Public feedback
+
+[Discussions and Issues](docs/FEEDBACK.md) are public. Use fictional examples. Keep conversations, session logs, databases, personal paths, credentials, and identifying screenshots private. Report suspected vulnerabilities through the [private security channel](SECURITY.md).

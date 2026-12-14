@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.13 · Stable
+
+- Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) for the interface. Conversation titles and messages keep their original language.
+- **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
+- Change the language during initial setup, in **Settings → General & Monitoring → Language**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change.
+- [Install or update](docs/INSTALL.md) on Apple Silicon with macOS 14 or later. Both update channels offer this stable release. You can keep your current beta preference.
+- Ask a question in [Q&A](https://github.com/jack1231222/contextcruise/discussions/categories/q-a), or [request a feature or report a bug](docs/FEEDBACK.md).
+
 ## 12.0.12-beta.1 · Build 10024
 
 - Filter conversations by activity, compaction count, context usage, or recent completion. Reorder cards and undo a hide.

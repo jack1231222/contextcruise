@@ -1,6 +1,12 @@
 # FAQ
 
-**Which version should I download?** Use [12.0.12-beta.1](INSTALL.md) on Apple Silicon with macOS 14 or later. The interface is in Simplified Chinese. The [previous bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) supports English and macOS 13.
+**Which version should I download?** [Install the stable release](INSTALL.md). ContextCruise 12.0.13 requires Apple Silicon and macOS 14 or later. For macOS 13, the [older bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available. Its features differ from the current release.
+
+**Can I get the stable release if I opted into beta updates?** Yes. Version 12.0.13 is a stable release on both the stable and beta channels. Leave **Receive Beta Updates** as it is. Choose **ContextCruise → Check for Updates…**. See the [upgrade guide](INSTALL.md) for a manual installation.
+
+**Why did the app open in English?** **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
+
+**How do I change the interface language?** Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Settings → General & Monitoring → Language**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.
 
 **Do I need Accessibility access?** Only for visible-text monitoring of ChatGPT and Kimi Chat. Local log monitoring and message search work without it. Enable each source separately in Settings. Kimi Desktop can still read local activity records and titles without Accessibility.
 
@@ -13,3 +19,5 @@
 **Why does the trend have gaps?** Only observed samples are drawn. A gap indicates missing observations.
 
 **What do the network arrows measure?** Machine-wide download and upload rates while traffic sampling is enabled. Public IP checks and remote reporting have separate controls. See [Privacy](../PRIVACY.md).
+
+**Where can I ask a question?** Ask in [Q&A](https://github.com/jack1231222/contextcruise/discussions/categories/q-a). For other topics, see the [feedback guide](FEEDBACK.md).

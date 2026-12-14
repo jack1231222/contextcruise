@@ -1,9 +1,30 @@
 name: Feature request
 description: Explain the task and expected improvement.
+title: "[Feature] "
+labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use fictional examples. Omit conversations, logs, databases, auth.json, credentials, personal paths, and identifying screenshots.
+        [Ask a question](https://github.com/jack1231222/contextcruise/discussions/categories/q-a) · [Report a vulnerability privately](https://github.com/jack1231222/contextcruise/security/advisories/new)
+  - type: input
+    id: version
+    attributes:
+      label: ContextCruise version
+      placeholder: "12.0.13"
+    validations:
+      required: true
   - type: textarea
     id: need
     attributes:
       label: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would you like to do differently?
+      description: Describe the outcome you want and any workaround you use today.
     validations:
       required: true

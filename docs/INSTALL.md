@@ -1,28 +1,36 @@
 # Install ContextCruise
 
-ContextCruise 12.0.12-beta.1 (build 10024) requires Apple Silicon and macOS 14 or later. The interface is in Simplified Chinese. Menu names below are English translations.
+ContextCruise 12.0.13 requires Apple Silicon and macOS 14 or later.
 
-Before upgrading, keep a copy of your current app and back up `~/Library/Application Support/ContextCruise`. Upgrades retain saved settings. Review your source and network choices after updating.
+[Download the stable DMG](https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/ContextCruise-12.0.13-macOS-arm64.dmg) · [SHA256SUMS](https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/SHA256SUMS) · [Release notes](../CHANGELOG.md)
 
-## Join the Sparkle beta channel
+## Update an existing installation
 
-1. Open the ContextCruise app menu and enable **Receive Beta Updates**.
-2. Choose **Check for Updates**. For periodic checks, also enable **Automatically Check for Updates**.
-3. When Sparkle offers the desired version, choose **Install Update** and follow the prompts. After relaunch, open the full window and check for 12.0.12 in the title bar.
+Version 12.0.13 is a stable release on both the stable and beta channels. Leave **Receive Beta Updates** as it is.
 
-If the update is unavailable, use the DMG below. Turn off **Receive Beta Updates** to leave the beta channel. This does not downgrade the installed app.
+1. Quit ContextCruise and back up the app and `~/Library/Application Support/ContextCruise`.
+2. Reopen the app and choose **ContextCruise → Check for Updates…**. Follow the prompts to install 12.0.13.
+3. After relaunch, check the version in the full window and review your data sources and network settings.
+
+Enable **Automatically Check for Updates** for periodic checks. If an older installation cannot find the update, use the disk image below.
 
 ## Install from a disk image
 
-1. Download the [DMG](https://github.com/jack1231222/contextcruise/releases/download/v12.0.12-beta.1/ContextCruise-12.0.12-beta.1-macOS-arm64.dmg) and [SHA256SUMS](https://github.com/jack1231222/contextcruise/releases/download/v12.0.12-beta.1/SHA256SUMS) to the same folder.
+1. Save the DMG and SHA256SUMS linked above in the same folder.
 2. In Terminal, open that folder with `cd` and run `shasum -a 256 -c SHA256SUMS`. Proceed only if the DMG is listed as `OK`.
 3. Quit ContextCruise, open the DMG, drag ContextCruise into Applications, and launch it from there.
 4. On first use, select your local Codex data folder (normally `~/.codex`). Existing installations reuse the saved folder if it is still readable.
-5. Click the menu bar icon for the overview. In **Settings > Data Sources**, enable only the sources you want. Grant Accessibility access only if you want visible-text estimates for ChatGPT or Kimi Chat.
+5. Click the menu bar icon for the overview. In the full window, under **Settings → Data sources**, enable only the sources you want. Grant Accessibility access only if you want visible-text estimates for ChatGPT or Kimi Chat.
+
+## Interface language
+
+**Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
+
+Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Settings → General & Monitoring → Language**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.
 
 See [Privacy](../PRIVACY.md) for local storage and optional connections.
 
-## Uninstall or Revert
+## Uninstall or revert
 
 Quit the app and move it to Trash. Data in `~/Library/Application Support/ContextCruise` and dedicated Keychain credentials remain unless you explicitly remove them. Back up and confirm before deleting data or credentials.
 

@@ -1,1 +1,14 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Questions and answers
+    url: https://github.com/jack1231222/contextcruise/discussions/categories/q-a
+    about: Get help with setup and usage.
+  - name: General discussion
+    url: https://github.com/jack1231222/contextcruise/discussions/categories/general
+    about: Share workflows and compare experiences.
+  - name: Ideas
+    url: https://github.com/jack1231222/contextcruise/discussions/categories/ideas
+    about: Discuss an idea before requesting a feature.
+  - name: Private security report
+    url: https://github.com/jack1231222/contextcruise/security/advisories/new
+    about: Report a suspected vulnerability privately.

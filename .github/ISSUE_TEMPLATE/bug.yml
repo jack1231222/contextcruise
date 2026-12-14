@@ -1,20 +1,25 @@
 name: Bug report
 description: Report a reproducible problem without private records.
 title: "[Bug] "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "Do not attach conversations, databases, auth.json, credentials, or personal paths."
+      value: |
+        This issue is public. Use fictional examples. Omit conversations, logs, databases, auth.json, credentials, personal paths, and identifying screenshots.
+        [Ask a question](https://github.com/jack1231222/contextcruise/discussions/categories/q-a) · [Report a vulnerability privately](https://github.com/jack1231222/contextcruise/security/advisories/new)
   - type: input
     id: versions
     attributes:
-      label: App build, Codex version, macOS version, and chip
+      label: App version and build, macOS version, and chip
+      description: Include the Codex version or other source version if relevant.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Reproduction steps
+      description: Use a fictional example. For language issues, include the screen, selected language, and first preferred macOS language if following the system.
     validations:
       required: true
   - type: textarea
