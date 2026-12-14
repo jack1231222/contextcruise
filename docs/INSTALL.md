@@ -14,13 +14,33 @@ Version 12.0.13 is a stable release on both the stable and beta channels. Leave 
 
 Enable **Automatically Check for Updates** for periodic checks. If an older installation cannot find the update, use the disk image below.
 
+## Verify the download
+
+The app and disk image in the [12.0.13 stable release](https://github.com/jack1231222/contextcruise/releases/tag/v12.0.13) carry Developer ID signatures and have passed Apple notarization. macOS checks downloaded software when you open it. [How macOS checks apps](https://support.apple.com/en-us/102445)
+
+To verify the download before opening it, save the [DMG](https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/ContextCruise-12.0.13-macOS-arm64.dmg) and [SHA256SUMS](https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/SHA256SUMS) in the same folder. Open Terminal in that folder and run the following command.
+
+~~~sh
+shasum -a 256 -c SHA256SUMS
+~~~
+
+The result should show <code>ContextCruise-12.0.13-macOS-arm64.dmg: OK</code>. If the checksum fails, discard that copy and download the two files again from the same release. If macOS reports a damaged app or an unverifiable developer, stop and [ask for help](https://github.com/jack1231222/contextcruise/discussions/categories/q-a).
+
+<details>
+<summary>Compare the SHA-256 digest for 12.0.13 manually</summary>
+
+~~~text
+7e6272a5eaf5e49182600d89a570e7f1956f61310db41aa970fdb7d9dff9a29e
+~~~
+
+</details>
+
 ## Install from a disk image
 
-1. Save the DMG and SHA256SUMS linked above in the same folder.
-2. In Terminal, open that folder with `cd` and run `shasum -a 256 -c SHA256SUMS`. Proceed only if the DMG is listed as `OK`.
-3. Quit ContextCruise, open the DMG, drag ContextCruise into Applications, and launch it from there.
-4. On first use, select your local Codex data folder (normally `~/.codex`). Existing installations reuse the saved folder if it is still readable.
-5. Click the menu bar icon for the overview. In the full window, under **Settings → Data sources**, enable only the sources you want. Grant Accessibility access only if you want visible-text estimates for ChatGPT or Kimi Chat.
+1. [Download the DMG](https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/ContextCruise-12.0.13-macOS-arm64.dmg) and [check the file](#verify-the-download).
+2. Quit ContextCruise, open the DMG, drag ContextCruise into Applications, and launch it from there.
+3. On first use, select your local Codex data folder (normally `~/.codex`). Existing installations reuse the saved folder if it is still readable.
+4. Click the menu bar icon for the overview. In the full window, under **Settings → Data sources**, enable only the sources you want. Grant Accessibility access only if you want visible-text estimates for ChatGPT or Kimi Chat.
 
 ## Interface language
 

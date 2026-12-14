@@ -4,6 +4,10 @@
 
 **Can I get the stable release if I opted into beta updates?** Yes. Version 12.0.13 is a stable release on both the stable and beta channels. Leave **Receive Beta Updates** as it is. Choose **ContextCruise → Check for Updates…**. See the [upgrade guide](INSTALL.md) for a manual installation.
 
+**Why might a new download still show zero?** GitHub updates the count for each release file separately. The README badge can also show a cached count. Check [downloads by version](https://jack1231222.github.io/contextcruise/downloads.html) for the latest figures available from GitHub. Only DMGs are included. Checksums are excluded. An update, a repeat download or a test may add to the count, so it cannot tell you how many people use the app.
+
+**How can I check the installer?** Download the disk image from the [official release](https://github.com/jack1231222/contextcruise/releases/latest) and [verify its checksum](INSTALL.md#verify-the-download). The 12.0.13 app and disk image are Developer ID signed and notarized by Apple.
+
 **Why did the app open in English?** **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
 
 **How do I change the interface language?** Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Settings → General & Monitoring → Language**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.

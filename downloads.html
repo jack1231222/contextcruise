@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>DMG downloads · ContextCruise</title>
+<title>ContextCruise · Mac downloads</title>
+<link rel="icon" href="assets/contextcruise-icon.png">
 <style>
 :root {
   color-scheme: light dark;
@@ -21,33 +22,53 @@ body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system
 main { max-width:860px; margin:auto; padding:0 clamp(18px,5vw,60px) 48px }
 header,.heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px }
 header { padding:24px 0; border-bottom:1px solid var(--line) }
-strong { display:flex; gap:10px; align-items:center; font-size:19px; letter-spacing:-.6px }
-svg { color:var(--sea) }
+.brand { display:flex; gap:10px; align-items:center; font-size:19px; letter-spacing:-.6px }
+header nav,footer nav { display:flex;gap:1em;align-items:center;flex-wrap:wrap }
 a { color:var(--blue); text-underline-offset:4px; overflow-wrap:anywhere }
 a:hover { text-decoration-thickness:2px }
 h1,h2,p { margin:0 }
 h1,h2 { font-size:20px; letter-spacing:-.5px; font-weight:600 }
-.heading { margin-top:44px }
+.heading { margin-top:30px }
+h1 { font-size:26px }
+.stats {display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0 16px}
+.stats > div {min-width:0}
+.stats > div + div {padding-left:clamp(18px,4vw,42px);border-left:1px solid var(--line)}
+.stats h2 {margin:0;color:var(--muted);font-weight:500;font-size:16px;letter-spacing:0}
+.stats p {font-variant-numeric:tabular-nums}
+#status {margin-top:10px}
+#stable-version {font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+#scope {margin-bottom:10px}
+#scope a {font-size:inherit}
+a:focus-visible,button:focus-visible {outline:3px solid var(--blue);outline-offset:4px}
+.download {display:inline-block;color:var(--paper);background:var(--sea);padding:8px 14px;border-radius:7px;
+  font-weight:600;text-decoration:none}
+.download:hover {text-decoration:underline}
 button { font:inherit; font-weight:550; background:transparent; color:var(--sea); cursor:pointer;
   border:1px solid currentColor; border-radius:8px; padding:7px 17px }
 button:hover { background:var(--wash) }
 button:disabled { opacity:.6; cursor:wait }
-#total { font-size:clamp(44px,9vw,84px); font-weight:650; color:var(--sea); line-height:1.2;
+#total,#stable-total { font-size:clamp(44px,8vw,66px); font-weight:650; color:var(--sea); line-height:1.2;
   letter-spacing:-.045em; overflow-wrap:anywhere; margin:6px 0 }
 p,th,header a,footer { font-size:14px; color:var(--muted) }
 #error { color:var(--alert); margin-top:8px }
-h2 { margin:36px 0 10px }
+h2 { margin:24px 0 10px }
 table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums }
-th,td { padding:14px 10px; border-bottom:1px solid var(--line); text-align:left }
-th { font-weight:500 }
+th,td { padding:11px 10px; border-bottom:1px solid var(--line); text-align:left }
+th { font-weight:500; border-top:1px solid var(--line) }
 th:first-child,td:first-child { padding-left:0; max-width:30ch }
 th:last-child,td:last-child { text-align:right; padding-right:0 }
 td:last-child { font-weight:650 }
 td:nth-child(2) { color:var(--sea) }
 td.preview { color:var(--blue) }
-footer { margin-top:28px; max-width:74ch }
+footer { margin-top:25px; max-width:82ch }
+footer nav {margin-top:20px}
 footer p { margin-bottom:12px }
 @media (max-width:600px) {
+  .stats {gap:12px}
+  .stats h2 {font-size:14px}
+  header nav {width:100%}
+  .heading {gap:8px}
+  h1 {font-size:22px}
   thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(100%) }
   tr { display:grid; grid-template-columns:1fr auto; padding:12px 0; border-bottom:1px solid var(--line) }
   td { border:0; padding:0; font-size:14px }
@@ -61,20 +82,33 @@ footer p { margin-bottom:12px }
 <body>
 <main>
   <header>
-    <strong>
-      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-        <circle cx="16" cy="16" r="14"/><path d="M9 23l4-10 10-4-4 10z" stroke-linejoin="round"/><path d="M13 13l6 6"/>
-      </svg>
+    <strong class="brand">
+      <img src="assets/contextcruise-icon.png" width="36" height="36" alt="">
       ContextCruise
     </strong>
-    <a href="https://github.com/jack1231222/contextcruise">View on GitHub ↗</a>
+    <nav aria-label="Project">
+      <a href="https://github.com/jack1231222/contextcruise">GitHub</a>
+      <a href="https://github.com/jack1231222/contextcruise/blob/main/docs/INSTALL.md#verify-the-download">Verify a download</a>
+      <a class="download" href="https://github.com/jack1231222/contextcruise/releases/latest">Get the Mac app ↗</a>
+    </nav>
   </header>
   <div class="heading">
-    <h1>Total DMG downloads</h1>
+    <h1>Mac downloads</h1>
     <button id="refresh" type="button" disabled>Refresh</button>
   </div>
-  <div aria-live="polite">
-    <p id="total">—</p>
+  <div aria-live="polite" aria-atomic="true">
+    <div class="stats">
+      <div>
+        <h2>All releases</h2>
+        <p id="total">—</p>
+        <p>DMG downloads, including betas</p>
+      </div>
+      <div>
+        <h2>Latest stable release</h2>
+        <p id="stable-total">—</p>
+        <p id="stable-version">Checking GitHub…</p>
+      </div>
+    </div>
     <p id="status"></p>
   </div>
   <p role="alert" id="error"></p>
@@ -82,13 +116,20 @@ footer p { margin-bottom:12px }
   <section id="breakdown" hidden>
     <h2>Downloads by release</h2>
     <table aria-label="DMG downloads by release">
-      <thead><tr><th>Version</th><th>Channel</th><th>Published (UTC)</th><th>Downloads</th></tr></thead>
+      <thead><tr><th>Version</th><th>Channel</th><th>Published (UTC)</th><th>DMG downloads</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
   </section>
   <footer>
-    <p>GitHub counts each download of a .dmg file on a public release. Repeat downloads and automatic updates can increase the total. These figures cannot tell you how many people installed the app.</p>
-    <p>Counts come directly from the <a href="https://api.github.com/repos/jack1231222/contextcruise/releases?per_page=100">GitHub Releases API</a>. Checksums and other files are excluded. <a href="https://github.com/jack1231222/contextcruise/releases">Browse releases ↗</a></p>
+    <p id="scope">Only Mac disk images (.dmg) count. The stable release is included in the total. Updates, tests and repeat downloads may count more than once per person. Checksum files are excluded.</p>
+    <p>Figures come from the <a href="https://api.github.com/repos/jack1231222/contextcruise/releases?per_page=100">GitHub Releases API</a>. New downloads can take time to appear. The project page badge may update later.</p>
+    <nav aria-label="Help">
+      <a href="https://github.com/jack1231222/contextcruise/releases">Release notes</a>
+      <a href="https://github.com/jack1231222/contextcruise/blob/main/PRIVACY.md">Privacy</a>
+      <a href="https://github.com/jack1231222/contextcruise/discussions/categories/q-a">Ask a question</a>
+      <a href="https://github.com/jack1231222/contextcruise/issues/new?template=feature.yml">Suggest a feature</a>
+      <a href="https://github.com/jack1231222/contextcruise/issues/new?template=bug.yml">Report a bug</a>
+    </nav>
   </footer>
 </main>
 <script>
@@ -111,7 +152,7 @@ async function getReleases() {
     if (!Array.isArray(batch)) throw new Error("Invalid response");
     for (const release of batch) {
       if (release.draft) continue;
-      const images = release.assets.filter(asset => /\.dmg$/i.test(asset.name));
+      const images = release.assets.filter(asset => asset.state === "uploaded" && /\.dmg$/i.test(asset.name));
       if (!images.length) continue;
       const count = images.reduce((sum, asset) => {
         if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) {
@@ -150,15 +191,19 @@ async function refresh() {
   try {
     const releases = await getReleases();
     const count = releases.reduce((sum, release) => sum + release.count, 0);
+    const stable = releases.find(release => !release.preview);
     byId("rows").replaceChildren(...releases.map(releaseRow));
     byId("breakdown").hidden = !releases.length;
     byId("total").textContent = number.format(count);
+    byId("stable-total").textContent = stable ? number.format(stable.count) : "—";
+    byId("stable-version").textContent = stable ? stable.tag : "No stable DMG available";
     const summary = releases.length ? `${releases.length} release${releases.length === 1 ? "" : "s"}` : "No public DMGs";
     lastResult = `${summary} · Last checked ${new Date().toLocaleString("en-US", {timeZoneName:"short"})}`;
     byId("status").textContent = lastResult;
     button.textContent = "Refresh";
   } catch (error) {
     byId("status").textContent = lastResult;
+    if (!lastResult) byId("stable-version").textContent = "Unavailable";
     byId("error").textContent = [403,429].includes(error.cause)
       ? "GitHub limited access. Try again later."
       : "Couldn’t load all download counts. Check your connection and try again.";
