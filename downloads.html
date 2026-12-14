@@ -143,14 +143,25 @@ let lastResult = "";
 
 async function getReleases() {
   const releases = new Map();
+  const seen = new Set();
+  // GitHub caps each response at 100 releases. Do not expose a running subtotal.
+  let expectedNext = false;
   for (let page = 1; ; page++) {
     const response = await fetch(`https://api.github.com/repos/${repo}/releases?per_page=100&page=${page}`, {
       credentials:"omit", cache:"no-store", signal:AbortSignal.timeout(20000)
     });
     if (!response.ok) throw new Error("GitHub request failed", {cause:response.status});
     const batch = await response.json();
-    if (!Array.isArray(batch)) throw new Error("Invalid response");
+    if (!Array.isArray(batch) || (expectedNext && batch.length === 0)) {
+      throw new Error("Incomplete release list");
+    }
+    const previousSize = seen.size;
     for (const release of batch) {
+      if (!Number.isSafeInteger(release.id) || typeof release.draft !== "boolean") {
+        throw new Error("Invalid release");
+      }
+      if (seen.has(release.id)) continue;
+      seen.add(release.id);
       if (release.draft) continue;
       const images = release.assets.filter(asset => asset.state === "uploaded" && /\.dmg$/i.test(asset.name));
       if (!images.length) continue;
@@ -160,12 +171,17 @@ async function getReleases() {
         }
         return sum + asset.download_count;
       }, 0);
+      if (!Number.isSafeInteger(count)) throw new Error("Invalid release total");
       releases.set(release.id, {
         tag:release.tag_name, preview:release.prerelease, published:new Date(release.published_at), count
       });
     }
     const links = response.headers.get("link");
-    if (links ? !links.includes('rel="next"') : batch.length < 100) break;
+    expectedNext = /;\s*rel\s*=\s*"?next\b/i.test(links || "");
+    // Follow the page sequence on the original endpoint, never a new host.
+    // Without a Link header, probe once more after every full page.
+    if (!expectedNext && (links || batch.length < 100)) break;
+    if (seen.size === previousSize) throw new Error("Repeated release page");
   }
   return [...releases.values()].sort((a,b) => b.published - a.published);
 }
@@ -191,6 +207,7 @@ async function refresh() {
   try {
     const releases = await getReleases();
     const count = releases.reduce((sum, release) => sum + release.count, 0);
+    if (!Number.isSafeInteger(count)) throw new Error("Invalid download total");
     const stable = releases.find(release => !release.preview);
     byId("rows").replaceChildren(...releases.map(releaseRow));
     byId("breakdown").hidden = !releases.length;

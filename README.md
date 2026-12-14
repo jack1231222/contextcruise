@@ -8,16 +8,16 @@
 
 <p align="center">
   <a href="https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/ContextCruise-12.0.13-macOS-arm64.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-v12.0.13-006e64?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Download ContextCruise v12.0.13 for Mac"></a>
+  &nbsp; <a href="docs/INSTALL.md#verify-the-download"><img src="assets/verified-build.svg" width="378" height="28" alt="Notarized by Apple · Signed with Developer ID"></a>
 </p>
 
 <p align="center">
   <strong>Apple Silicon · macOS 14 or later · 40.9 MiB</strong><br>
-  <a href="FREE_USE_LICENSE.md">Free to use</a> · <a href="docs/INSTALL.md#verify-the-download">Signed with Developer ID · Notarized by Apple</a> · <a href="PRIVACY.md">Local monitoring by default</a>
+  <a href="FREE_USE_LICENSE.md">Free to use</a> · <a href="PRIVACY.md">Local monitoring by default</a> · <a href="docs/INSTALL.md#verify-the-download">Verify the download</a>
 </p>
 
 <p align="center">
-  <a href="https://jack1231222.github.io/contextcruise/downloads.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjqp.vercel.app%2Fapi%2Fv0%3Furl%3Dhttps%253A%252F%252Fapi.github.com%252Frepos%252Fjack1231222%252Fcontextcruise%252Freleases%253Fper_page%253D100%26jq%3Dif%2520type%253D%253D%2522array%2522%2520and%2520length%253E0%2520and%2520length%253C100%2520then%2520%255B%2520.%255B%255D%257Cselect%2528.draft%253D%253Dfalse%2529%257C.assets%255B%255D%257Cselect%2528.state%253D%253D%2522uploaded%2522%2520and%2520%2528.name%257Cascii_downcase%257Cendswith%2528%2522.dmg%2522%2529%2529%2529%257C.download_count%2520%255D%2520%257C%2520if%2520length%253E0%2520and%2520all%2528.%255B%255D%253Btype%253D%253D%2522number%2522%2520and%2520.%253E%253D0%2529%2520then%2520%257Btotal%253Aadd%257D%2520else%2520empty%2520end%2520else%2520empty%2520end&amp;query=%24.total&amp;label=Total%20DMG%20downloads&amp;color=006e64" alt="Total DMG downloads across all releases" align="middle"></a>
-  &nbsp; <a href="https://jack1231222.github.io/contextcruise/downloads.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjack1231222%2Fcontextcruise%2Freleases%2Fassets%2F877732201&amp;query=%24.download_count&amp;label=v12.0.13%20DMG%20downloads&amp;color=006e64" alt="DMG downloads for v12.0.13" align="middle"></a>
+  <a href="https://jack1231222.github.io/contextcruise/downloads.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjqp.vercel.app%2Fapi%2Fv0%3Furl%3Dhttps%253A%252F%252Fapi.github.com%252Frepos%252Fjack1231222%252Fcontextcruise%252Freleases%253Fper_page%253D100%26url%3Dhttps%253A%252F%252Fr.jina.ai%252Fhttps%253A%252F%252Fjack1231222.github.io%252Fcontextcruise%252Fdownloads.html%253Fview%253Ddmgs%26jq%3Dif%2520%2528.%255B0%255D%257Ctype%253D%253D%2522array%2522%2520and%2520length%253E0%2520and%2520length%253C100%2529%2520then%2520%255B.%255B0%255D%255B%255D%257Cselect%2528.draft%253D%253Dfalse%2529%257C.assets%255B%255D%257Cselect%2528.state%253D%253D%2522uploaded%2522%2520and%2520%2528.name%257Cascii_downcase%257Cendswith%2528%2522.dmg%2522%2529%2529%2529%257C.download_count%255D%257Cselect%2528length%253E0%2520and%2520all%2528type%253D%253D%2522number%2522%2520and%2520.%253E%253D0%2529%2529%257Cadd%2520else%2520%255B.%255B1%255D%255B%255D%257C%255B..%257Cstrings%255D%257Cjoin%2528%2522%252C%2522%2529%255D%257Cindex%2528%2522%2523%2523%2520All%2520releases%2522%2529%2520as%2520%2524i%257Cselect%2528%2524i%2520and%2520%2528.%255B%2524i%252B2%255D%257Cstartswith%2528%2522DMG%2520downloads%2522%2529%2529%2529%257C.%255B%2524i%252B1%255D%257Csplit%2528%2522%252C%2522%2529%257Cjoin%2528%2522%2522%2529%257Ctonumber%2520end%257C%257Btotal%253A.%257D&amp;query=%24.total&amp;label=Total%20DMG%20downloads&amp;color=006e64" alt="Total DMG downloads across all releases"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
 
 ## Download counts
 
-Both counters update automatically from GitHub. The total covers stable and beta DMGs. It already includes the current version. Checksum files are excluded. Updates, tests and repeat downloads can each count. Recent downloads may take a few minutes to appear. [See downloads by version](https://jack1231222.github.io/contextcruise/downloads.html).
+The counter adds up Mac disk image downloads across all public releases, including betas. It excludes checksum files. Updates, tests and repeat downloads can each count. The badge refreshes automatically but may lag behind GitHub. [Check the latest counts by version](https://jack1231222.github.io/contextcruise/downloads.html).
 
 ## Help and feedback
 
