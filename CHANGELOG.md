@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.32 · Stable
+
+- Interface Language is visible at the top of every Settings tab, with English, Simplified Chinese, Traditional Chinese (Taiwan), and Follow System.
+- Codex card titles open original threads; sorting uses a native menu that remains available during live refreshes.
+- Three or more compactions qualify for follow-up independently of context usage. Exactly two still require a recent sample that meets the context threshold.
+- Live cards distinguish total and output throughput and display a whole-number model-to-tool ratio. Attached conversations contribute to their parent where supported.
+- Timing cache changes are saved incrementally, reducing background writes.
+
 ## 12.0.13 · Stable
 
 - Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) for the interface. Conversation titles and messages keep their original language.

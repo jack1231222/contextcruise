@@ -1,16 +1,16 @@
 # FAQ
 
-**Which version should I download?** [Install the stable release](INSTALL.md). ContextCruise 12.0.13 requires Apple Silicon and macOS 14 or later. For macOS 13, the [older bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available. Its features differ from the current release.
+**Which version should I download?** [Install the stable release](INSTALL.md). ContextCruise 12.0.32 requires Apple Silicon and macOS 14 or later. For macOS 13, the [older bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available. Its features differ from the current release.
 
-**Can I get the stable release if I opted into beta updates?** Yes. Version 12.0.13 is a stable release on both the stable and beta channels. Leave **Receive Beta Updates** as it is. Choose **ContextCruise → Check for Updates…**. See the [upgrade guide](INSTALL.md) for a manual installation.
+**Can I get the stable release if I opted into beta updates?** Yes. Install the 12.0.32 disk image manually. You can keep your existing beta preference.
 
 **Why might a new download still show zero?** GitHub updates the count for each release file separately. The README badge can also show a cached count. Check [downloads by version](https://jack1231222.github.io/contextcruise/downloads.html) for the latest figures available from GitHub. Only DMGs are included. Checksums are excluded. An update, a repeat download or a test may add to the count, so it cannot tell you how many people use the app.
 
-**How can I check the installer?** Download the disk image from the [official release](https://github.com/jack1231222/contextcruise/releases/latest) and [verify its checksum](INSTALL.md#verify-the-download). The 12.0.13 app and disk image are Developer ID signed and notarized by Apple.
+**How can I check the installer?** Download the disk image from the [official release](https://github.com/jack1231222/contextcruise/releases/latest) and [verify its checksum](INSTALL.md#verify-the-download). The 12.0.32 app and disk image are Developer ID signed and notarized by Apple.
 
 **Why did the app open in English?** **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
 
-**How do I change the interface language?** Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Settings → General & Monitoring → Language**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.
+**How do I change the interface language?** Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Interface Language** at the top of **Settings**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.
 
 **Do I need Accessibility access?** Only for visible-text monitoring of ChatGPT and Kimi Chat. Local log monitoring and message search work without it. Enable each source separately in Settings. Kimi Desktop can still read local activity records and titles without Accessibility.
 
