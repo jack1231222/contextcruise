@@ -1,5 +1,12 @@
 # Release Notes
 
+## 12.0.41 · Stable
+
+- **Completion reminders, built in.** Open **Settings → Display & Alerts → FinishInbox** to enable menu-bar reminders for confirmed Codex, DeepSeek Harness, and Kimi Desktop completions from your enabled sources. No separate app is needed. Past, failed, and canceled tasks do not trigger new reminders.
+- **Live rates and today's network traffic.** See download and upload rates and the amounts recorded today. Details show traffic for identified desktop AI apps and their attributable tools, not usage for the entire Mac or each individual model.
+- **Controls stay open while data refreshes.** The live trend's speed metric and time range now use direct controls. Other live menus preserve the options you opened even as underlying data refreshes.
+- **Read active time without visual seams.** The conversation timeline joins active intervals in order; it does not turn waiting or idle time into model or tool time.
+
 ## 12.0.32 · Stable
 
 - Interface Language is visible at the top of every Settings tab, with English, Simplified Chinese, Traditional Chinese (Taiwan), and Follow System.
