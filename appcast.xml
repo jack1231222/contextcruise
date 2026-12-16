@@ -1,7 +1,7 @@
-<?xml version="1.0" standalone="yes"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>ContextCruise</title>
+        <title>ContextCruise stable releases</title>
         <item>
             <title>12.0.41</title>
             <pubDate>Wed, 16 Dec 2026 12:04:22 +0800</pubDate>
@@ -10,6 +10,15 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.41/ContextCruise-12.0.41-macOS-arm64.dmg" length="43508919" type="application/octet-stream" sparkle:edSignature="ukHZhVzjaCHYGUGA1DDJzPCYsN+49GEoBqWLUsTA7gfiK0PRBUws3ck1Bc008GGriScfQlZVoxt16KVWEt/UBA=="/>
+        </item>
+        <item>
+            <title>12.0.13</title>
+            <pubDate>Mon, 14 Dec 2026 11:52:29 +0800</pubDate>
+            <sparkle:version>10025</sparkle:version>
+            <sparkle:shortVersionString>12.0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.13/ContextCruise-12.0.13-macOS-arm64.dmg" length="42938130" type="application/octet-stream" sparkle:edSignature="EoeGrebWHJpdW8yIyghomOwg4h/6ZNZCMTB3NFVbxsssYaIXVGcl3ptGMUCTCg6gVgjTbNCkiHTXWkFiF+cwBg==" />
         </item>
     </channel>
 </rss>
