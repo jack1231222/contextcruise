@@ -1,5 +1,12 @@
 # Release Notes
 
+## 12.0.42 · Stable
+
+- **Check for updates when you open ContextCruise.** With automatic checks enabled, startup checks run quietly in the background, then open the update prompt only when a new version is available and you’re using ContextCruise.
+- **The update prompt is visible in menu bar mode.** A waiting reminder comes forward when you open the app, without interrupting work in another app.
+- **No repeat prompts or automatic installation.** Briefly reopening the window does not launch another check. Remind Me Later holds that version's reminder for a day; Check for Updates still works at any time.
+- **Recover from a lost connection.** Temporary connectivity errors can retry while the app is in view. No error dialog appears for a failed background check, and ignoring a reminder never installs an update.
+
 ## 12.0.41 · Stable
 
 - **Completion reminders, built in.** Open **Settings → Display & Alerts → FinishInbox** to enable menu-bar reminders for confirmed Codex, DeepSeek Harness, and Kimi Desktop completions from your enabled sources. No separate app is needed. Past, failed, and canceled tasks do not trigger new reminders.
