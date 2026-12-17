@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.58 · Stable
+
+- **More detail, less scrolling.** Open a conversation from the menu bar to see speed, activity time, usage and cost, context, subagents and tool calls in one compact overview. Click any section to drill down. Drag the lower-right corner to resize the menu bar panel; double-click it to reset.
+- **Clearer conversation cards.** The context ring and compaction count are easier to scan. Live total throughput uses whole tokens per second, without a “K” abbreviation. The dashboard still shows averages. Main and side conversation usage is labeled separately from today's usage.
+- **Customize the menu bar.** Choose which counts and speeds appear, and place them on either side of the app icon.
+- **Better DeepSeek Harness cards.** Pin or favorite a conversation and see subagents and side chats as separate counts where the logs provide them.
+- **Optional extra sources.** Add a selected local JSON or JSONL log, or opt into a supported visible read-only pane in a chosen desktop app. These sources are separate from built-in usage totals and are off until configured.
+
 ## 12.0.42 · Stable
 
 - **Check for updates when you open ContextCruise.** With automatic checks enabled, startup checks run quietly in the background, then open the update prompt only when a new version is available and you’re using ContextCruise.

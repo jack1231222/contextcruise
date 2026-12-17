@@ -10,6 +10,8 @@ ChatGPT, Kimi Desktop, and DeepSeek Harness are independent options under **Sett
 - **Kimi Desktop** reads local activity records and titles. Kimi Chat also uses Accessibility to estimate output speed from visible text.
 - **DeepSeek Harness** reads local session records, including titles and usage.
 
+Optional custom sources are off until you configure them. A local custom source reads only the selected JSON or JSONL file within its approved folder and presents selected fields. A custom desktop app source uses macOS Accessibility to read a selected visible, read-only text pane locally and estimate output rate. It excludes secure and editable controls. Custom readings are separate from the built-in source totals.
+
 Accessibility is optional for log monitoring. You can revoke it in **System Settings → Privacy & Security → Accessibility**. Visible-text estimates are computed locally.
 
 Message search scans loaded Codex and DeepSeek Harness records on demand. You can include archived records. Leaving search releases the matching snippets. The app does not build a persistent full-text index for this search.
