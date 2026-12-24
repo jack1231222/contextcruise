@@ -1,6 +1,6 @@
 # Scope and limitations
 
-ContextCruise 12.0.32 requires Apple Silicon and macOS 14 or later. This release has not been verified on a clean installation of macOS 14. Earlier macOS 13 results apply only to the older beta.
+The current stable release requires Apple Silicon and macOS 14 or later. The minimum OS requirement does not establish clean-install test coverage on every supported macOS version. Earlier macOS 13 test results apply only to the older beta.
 
 - The interface supports English, Simplified Chinese, and Traditional Chinese (Taiwan). **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list. [Changing the language](INSTALL.md#interface-language) takes effect when you reopen the app.
 - ChatGPT and Kimi Chat token counts and rates depend on text exposed through Accessibility. Hidden reasoning, attachment contents, and server-side context changes are outside these estimates.

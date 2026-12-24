@@ -1,12 +1,12 @@
 # FAQ
 
-**Which version should I download?** [Install the stable release](INSTALL.md). ContextCruise 12.0.32 requires Apple Silicon and macOS 14 or later. For macOS 13, the [older bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available. Its features differ from the current release.
+**Which version should I download?** [Install the stable release](INSTALL.md). The current stable release requires Apple Silicon and macOS 14 or later. For macOS 13, the [older bilingual beta](https://github.com/jack1231222/contextcruise/releases/tag/v1.0.0-beta.2) remains available. Its features differ from the current release.
 
-**Can I get the stable release if I opted into beta updates?** Yes. Install the 12.0.32 disk image manually. You can keep your existing beta preference.
+**Can I get the stable release if I opted into beta updates?** Yes. The stable release is offered on both update channels. You can keep your existing beta preference. If in-app updating does not work, follow the [installation guide](INSTALL.md).
 
-**Why might a new download still show zero?** GitHub updates the count for each release file separately. The README badge can also show a cached count. Check [downloads by version](https://jack1231222.github.io/contextcruise/downloads.html) for the latest figures available from GitHub. Only DMGs are included. Checksums are excluded. An update, a repeat download or a test may add to the count, so it cannot tell you how many people use the app.
+**Why might a new download still show zero?** GitHub updates the count for each release file separately. The README badge can also show a cached count. Check [downloads by version](https://jack1231222.github.io/contextcruise/downloads.html) for the latest figures available from GitHub. Only uploaded ContextCruise Mac installers (DMG and ZIP) are included. Checksums and unrelated archives are excluded. An update, a repeat download or a test may add to the count, so it cannot tell you how many people use the app.
 
-**How can I check the installer?** Download the disk image from the [official release](https://github.com/jack1231222/contextcruise/releases/latest) and [verify its checksum](INSTALL.md#verify-the-download). The 12.0.32 app and disk image are Developer ID signed and notarized by Apple.
+**How can I check the installer?** Download the installer from the [latest stable release](https://github.com/jack1231222/contextcruise/releases/latest) and follow the [download verification instructions](INSTALL.md#verify-the-download) for its checksum and signing information.
 
 **Why did the app open in English?** **Follow System** uses the first language in your macOS preferred languages list. If that language is unsupported, ContextCruise uses English, even if a supported language appears later in the list.
 

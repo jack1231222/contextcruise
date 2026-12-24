@@ -41,7 +41,7 @@
 - **Conversations** · Find active sessions, check remaining context and see how often each conversation has been compacted. Pin an important card or save it to Favorites.
 - **Search** · Use **Command-F** to filter cards or **Shift-Command-F** to search the contents of loaded Codex and DeepSeek Harness records.
 - **Usage history** · Compare models, review token totals and see how much time went to model output or tools. API-equivalent costs are estimates.
-- **Data sources** · ChatGPT, Kimi Desktop and DeepSeek Harness are separate options. All three are off on a new installation. Visible-text estimates for ChatGPT and Kimi Chat require Accessibility access. [Read the privacy notice](PRIVACY.md).
+- **Data sources** · ChatGPT, Kimi Desktop, DeepSeek Harness and Antigravity desktop are separate options, off on a new installation. Antigravity monitoring reads supported local metadata and usage records only; unsupported values remain unavailable. Visible-text estimates for ChatGPT and Kimi Chat require Accessibility access. [Read the privacy notice](PRIVACY.md).
 
 - **FinishInbox** · Get a menu-bar reminder when a supported task is confirmed complete. Enable it under **Settings → Display & alerts**. [Completion reminder guide](docs/finish-inbox.md).
 - **Network traffic** · See live rates and the upload/download amounts recorded today for supported desktop AI apps and attributable tools.
