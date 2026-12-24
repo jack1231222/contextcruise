@@ -101,7 +101,7 @@ footer p { margin-bottom:12px }
       <div>
         <h2>All releases</h2>
         <p id="total">—</p>
-        <p>DMG downloads, including betas</p>
+        <p>Installer downloads, including betas (DMG and ZIP)</p>
       </div>
       <div>
         <h2>Latest stable release</h2>
@@ -115,13 +115,13 @@ footer p { margin-bottom:12px }
   <noscript>Enable JavaScript to load counts from GitHub.</noscript>
   <section id="breakdown" hidden>
     <h2>Downloads by release</h2>
-    <table aria-label="DMG downloads by release">
-      <thead><tr><th>Version</th><th>Channel</th><th>Published (UTC)</th><th>DMG downloads</th></tr></thead>
+    <table aria-label="Installer downloads by release">
+      <thead><tr><th>Version</th><th>Channel</th><th>Published (UTC)</th><th>Installer downloads</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
   </section>
   <footer>
-    <p id="scope">Only Mac disk images (.dmg) count. The stable release is included in the total. Updates, tests and repeat downloads may count more than once per person. Checksum files are excluded.</p>
+    <p id="scope">Only uploaded ContextCruise Mac installer DMG and ZIP assets count. The stable release is included in the total. Updates, tests and repeat downloads may count more than once per person. Checksums and unrelated archives are excluded.</p>
     <p>Figures come from the <a href="https://api.github.com/repos/jack1231222/contextcruise/releases?per_page=100">GitHub Releases API</a>. New downloads can take time to appear. The project page badge may update later.</p>
     <nav aria-label="Help">
       <a href="https://github.com/jack1231222/contextcruise/releases">Release notes</a>
@@ -163,7 +163,7 @@ async function getReleases() {
       if (seen.has(release.id)) continue;
       seen.add(release.id);
       if (release.draft) continue;
-      const images = release.assets.filter(asset => asset.state === "uploaded" && /\.dmg$/i.test(asset.name));
+      const images = release.assets.filter(asset => asset.state === "uploaded" && /^ContextCruise-[0-9]+\.[0-9]+\.[0-9]+(?:-beta\.[0-9]+)?-macOS-arm64\.(?:dmg|zip)$/i.test(asset.name));
       if (!images.length) continue;
       const count = images.reduce((sum, asset) => {
         if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) {
@@ -213,8 +213,8 @@ async function refresh() {
     byId("breakdown").hidden = !releases.length;
     byId("total").textContent = number.format(count);
     byId("stable-total").textContent = stable ? number.format(stable.count) : "—";
-    byId("stable-version").textContent = stable ? stable.tag : "No stable DMG available";
-    const summary = releases.length ? `${releases.length} release${releases.length === 1 ? "" : "s"}` : "No public DMGs";
+    byId("stable-version").textContent = stable ? stable.tag : "No stable installer available";
+    const summary = releases.length ? `${releases.length} release${releases.length === 1 ? "" : "s"}` : "No public installers";
     lastResult = `${summary} · Last checked ${new Date().toLocaleString("en-US", {timeZoneName:"short"})}`;
     byId("status").textContent = lastResult;
     button.textContent = "Refresh";
