@@ -3,13 +3,22 @@
     <channel>
         <title>ContextCruise</title>
         <item>
+            <title>12.0.89</title>
+            <pubDate>Thu, 24 Dec 2026 13:09:49 +0800</pubDate>
+            <sparkle:version>120089</sparkle:version>
+            <sparkle:shortVersionString>12.0.89</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.89/ContextCruise-12.0.89-macOS-arm64.zip" length="36462942" type="application/octet-stream" sparkle:edSignature="CiTmG0ajxF4VWpeneNhhKidguFVIpAbDHcjzJYIU1c7X2PMHskSZA8wj3bysBiTzz7aFGh9cQvjIB1DPFF3dBg==" />
+        </item>
+        <item>
             <title>12.0.58</title>
             <pubDate>Thu, 17 Dec 2026 09:05:50 +0800</pubDate>
             <sparkle:version>120058</sparkle:version>
             <sparkle:shortVersionString>12.0.58</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.58/ContextCruise-12.0.58-macOS-arm64.dmg" length="43112107" type="application/octet-stream" sparkle:edSignature="PqpaYe6J1QiiI49r75J1UkifebT03jm9Q5Uu1L/J6FHQ9fvoCaVel5FqBFdXKpcaJcHwjkbhQ5127xuI7SK/Dg=="/>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.58/ContextCruise-12.0.58-macOS-arm64.dmg" length="43112107" type="application/octet-stream" sparkle:edSignature="PqpaYe6J1QiiI49r75J1UkifebT03jm9Q5Uu1L/J6FHQ9fvoCaVel5FqBFdXKpcaJcHwjkbhQ5127xuI7SK/Dg==" />
         </item>
         <item>
             <title>12.0.42</title>
@@ -18,7 +27,7 @@
             <sparkle:shortVersionString>12.0.42</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.42/ContextCruise-12.0.42-macOS-arm64.dmg" length="43584340" type="application/octet-stream" sparkle:edSignature="RwitIUNldGWZ4ocnFt2yI3mmR9NSEVJnj5JY1QsZW6lchLIKu82KA3rBhdXFBUUKqdS/dki9go0scG1yxlAlBw=="/>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.42/ContextCruise-12.0.42-macOS-arm64.dmg" length="43584340" type="application/octet-stream" sparkle:edSignature="RwitIUNldGWZ4ocnFt2yI3mmR9NSEVJnj5JY1QsZW6lchLIKu82KA3rBhdXFBUUKqdS/dki9go0scG1yxlAlBw==" />
         </item>
         <item>
             <title>12.0.41</title>
@@ -27,7 +36,7 @@
             <sparkle:shortVersionString>12.0.41</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.41/ContextCruise-12.0.41-macOS-arm64.dmg" length="43508919" type="application/octet-stream" sparkle:edSignature="ukHZhVzjaCHYGUGA1DDJzPCYsN+49GEoBqWLUsTA7gfiK0PRBUws3ck1Bc008GGriScfQlZVoxt16KVWEt/UBA=="/>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.41/ContextCruise-12.0.41-macOS-arm64.dmg" length="43508919" type="application/octet-stream" sparkle:edSignature="ukHZhVzjaCHYGUGA1DDJzPCYsN+49GEoBqWLUsTA7gfiK0PRBUws3ck1Bc008GGriScfQlZVoxt16KVWEt/UBA==" />
         </item>
         <item>
             <title>12.0.13</title>

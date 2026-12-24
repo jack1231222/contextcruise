@@ -4,11 +4,12 @@
 
 ContextCruise reads session records in the Codex folder you select. Settings, indexes, and derived history are stored locally in the app's data directory. Titles and excerpts may contain sensitive information.
 
-ChatGPT, Kimi Desktop, and DeepSeek Harness are independent options under **Settings → Data sources** in the full window. All three are off on new installations. Upgrades retain saved choices.
+ChatGPT, Kimi Desktop, DeepSeek Harness, and Antigravity desktop are independent options under **Settings → Data sources** in the full window. These sources are off on new installations. Upgrades retain saved choices.
 
 - **ChatGPT** looks up conversation titles in the selected local catalog. With macOS Accessibility access, it also reads visible text locally to estimate token rates.
 - **Kimi Desktop** reads local activity records and titles. Kimi Chat also uses Accessibility to estimate output speed from visible text.
 - **DeepSeek Harness** reads local session records, including titles and usage.
+- **Antigravity desktop** reads local conversation-summary metadata, including titles, status and timestamps, and supported local usage records when available. Native summaries are read-only; unsupported timing, context, and cost are left unavailable.
 
 Optional custom sources are off until you configure them. A local custom source reads only the selected JSON or JSONL file within its approved folder and presents selected fields. A custom desktop app source uses macOS Accessibility to read a selected visible, read-only text pane locally and estimate output rate. It excludes secure and editable controls. Custom readings are separate from the built-in source totals.
 

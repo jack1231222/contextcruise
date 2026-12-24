@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.89 · Stable
+
+- More precise model versus execution timing, with elapsed-time overlap accounted for. The execution side is normalized to 1; unavailable evidence is not presented as zero or guessed.
+- Conversation cards distinguish lifetime reference cost from today's usage and only display confirmed output/compaction samples. Previous-turn context samples are marked while new usage is pending.
+- Better Codex 0.180 compatibility: initialization-only checkpoints and duplicate compaction events are excluded from counts; delayed tool updates do not create false activity. Remaining context tokens are visible when evidence is available.
+- Direct navigation to supported original conversations, configurable menu-bar speed displays, and compact detail controls.
+- Optional Antigravity desktop monitoring reads local conversation metadata only when enabled; unsupported context, cost, and timing values remain unavailable. This release does not estimate missing native events.
+
 ## 12.0.58 · Stable
 
 - **More detail, less scrolling.** Open a conversation from the menu bar to see speed, activity time, usage and cost, context, subagents and tool calls in one compact overview. Click any section to drill down. Drag the lower-right corner to resize the menu bar panel; double-click it to reset.
