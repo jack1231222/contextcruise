@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.117 · Stable
+
+- New quota dashboard and menu-bar cards with independently configurable providers, official CLI detection and connection tests, and five-hour reset countdowns. Optional read-only JSON quota snapshots and manual entries are clearly distinguished.
+- Flexible data-source setup: enter without Codex, choose or reset log directories, verify paths, and configure Antigravity and Kimi desktop roots.
+- Local AI service connections: Ollama, LM Studio, MLX and OpenAI-compatible loopback services expose validated model lists and loaded state when available, without sending generation requests.
+- Expanded Antigravity conversation cards, confirmed compaction counts, context and original-conversation navigation where available, completion reminders and explicitly marked estimated rates. Partial speed samples no longer blank the entire aggregate.
+- Updated English, Simplified Chinese and Traditional Chinese setup and quota layouts. Online price and FX checks now run every seven days if enabled.
+
 ## 12.0.89 · Stable
 
 - More precise model versus execution timing, with elapsed-time overlap accounted for. The execution side is normalized to 1; unavailable evidence is not presented as zero or guessed.

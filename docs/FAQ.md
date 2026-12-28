@@ -12,6 +12,10 @@
 
 **How do I change the interface language?** Choose English, Simplified Chinese, or Traditional Chinese (Taiwan) during initial setup, in **Interface Language** at the top of **Settings**, or from **ContextCruise → Language**. Quit and reopen the app to apply the change. Your conversation titles and messages keep their original language.
 
+**Do I need Codex?** No. Choose Enter App without Codex on first use and configure the sources you actually use. See the [connection guide](CONNECT.md).
+
+**Can I connect a local model service?** Yes, through Settings → Data Sources → Local AI Services. It reads supported model metadata on loopback only; it does not generate text to test your connection.
+
 **Do I need Accessibility access?** Only for visible-text monitoring of ChatGPT and Kimi Chat. Local log monitoring and message search work without it. Enable each source separately in Settings. Kimi Desktop can still read local activity records and titles without Accessibility.
 
 **How do I find a message?** Press **Shift-Command-F**, select a source, enter a phrase, and press Return. You can include archived conversations. Press Escape to stop a search or clear a stopped search. **Command-F** searches card details such as title, project, model, source, and ID.
