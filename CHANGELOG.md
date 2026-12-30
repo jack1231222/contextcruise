@@ -1,5 +1,13 @@
 # Release Notes
 
+## 12.0.131 · Stable
+
+- Sort the conversation grid by 11 metrics, including total and output rates, today's tokens and requests, performance, compactions and context. Toggle ascending/descending; missing values stay last. Recent completions are arranged newest first.
+- Distinct AI-platform badges (not model badges) distinguish Antigravity, Codex and other sources. The aggregate dashboard is compact and can be fully collapsed.
+- Verified Anti → Codex CLI receipts are attributed to conversations and displayed separately from native Codex logs without double counting. Unknown and unresolved evidence is explicit.
+- Quota menu indicators use compact spacing, independently colored remaining percentages, and optional speed-based animation. Historical readings are marked; expired values are unavailable, not zero.
+- Configure custom quota sources through Data Sources: local JSON files or explicit loopback JSON APIs with configurable fields, alongside official CLI setup. No API keys, remote quota requests, or inference requests are sent by custom quota connections.
+
 ## 12.0.117 · Stable
 
 - New quota dashboard and menu-bar cards with independently configurable providers, official CLI detection and connection tests, and five-hour reset countdowns. Optional read-only JSON quota snapshots and manual entries are clearly distinguished.

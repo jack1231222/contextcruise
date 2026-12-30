@@ -3,6 +3,15 @@
     <channel>
         <title>ContextCruise</title>
         <item>
+            <title>12.0.131</title>
+            <pubDate>Wed, 30 Dec 2026 14:04:30 +0800</pubDate>
+            <sparkle:version>120131</sparkle:version>
+            <sparkle:shortVersionString>12.0.131</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jack1231222/contextcruise/releases/download/v12.0.131/ContextCruise-12.0.131-macOS-arm64.zip" length="37330440" type="application/octet-stream" sparkle:edSignature="79gZl03AlkR1rNOV9FN6M248tQdndD2vOvuHDxfpD3L3sM+333meIl1pOb3CJkoZfxYIlOtJPfwKRzN2LhnUAg==" />
+        </item>
+        <item>
             <title>12.0.117</title>
             <pubDate>Mon, 28 Dec 2026 11:49:54 +0800</pubDate>
             <sparkle:version>120117</sparkle:version>
