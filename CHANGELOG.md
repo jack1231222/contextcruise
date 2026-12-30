@@ -1,5 +1,11 @@
 # Release Notes
 
+## 12.0.133 · Stable
+
+- Streamlined Antigravity cards: removed the visible-text-growth and Codex-call summary rows. Verified receipt details and aggregate statistics remain available.
+- Reduced unnecessary background work using visibility-aware refresh, cached local metadata and incremental updates; improved monitoring responsiveness when opening a visible panel.
+- Improved network traffic sampling and wake handling, while keeping the existing data-source permissions, language options and update settings.
+
 ## 12.0.131 · Stable
 
 - Sort the conversation grid by 11 metrics, including total and output rates, today's tokens and requests, performance, compactions and context. Toggle ascending/descending; missing values stay last. Recent completions are arranged newest first.
